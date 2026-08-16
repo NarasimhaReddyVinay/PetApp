@@ -21,6 +21,10 @@ import androidx.compose.material.icons.filled.Male
 import androidx.compose.material.icons.filled.MedicalInformation
 import androidx.compose.material.icons.filled.ModelTraining
 import androidx.compose.material.icons.filled.Payments
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.Book
+import androidx.compose.material.icons.filled.Map
+import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.QrCode
 import androidx.compose.material.icons.filled.ReportProblem
 import androidx.compose.material.icons.filled.MonitorWeight
@@ -396,6 +400,54 @@ fun ProfileScreen(petName: String, navController: NavController) {
                         Icon(Icons.Default.Payments, contentDescription = null)
                         Spacer(modifier = Modifier.width(8.dp))
                         Text("Expense Tracker")
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Button(
+                            onClick = { navController.navigate(Screen.PetJournal.route) },
+                            modifier = Modifier.weight(1f),
+                            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer, contentColor = MaterialTheme.colorScheme.onTertiaryContainer)
+                        ) {
+                            Icon(Icons.Default.Book, contentDescription = null)
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Journal")
+                        }
+                        Button(
+                            onClick = { navController.navigate(Screen.PetNutrition.route) },
+                            modifier = Modifier.weight(1f),
+                            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer, contentColor = MaterialTheme.colorScheme.onTertiaryContainer)
+                        ) {
+                            Icon(Icons.Default.Restaurant, contentDescription = null)
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Nutrition")
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Button(
+                            onClick = { navController.navigate(Screen.PetMap.route) },
+                            modifier = Modifier.weight(1f),
+                            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondaryContainer, contentColor = MaterialTheme.colorScheme.onSecondaryContainer)
+                        ) {
+                            Icon(Icons.Default.Map, contentDescription = null)
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Maps")
+                        }
+                        Button(
+                            onClick = { navController.navigate(Screen.PetVault.route) },
+                            modifier = Modifier.weight(1f),
+                            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondaryContainer, contentColor = MaterialTheme.colorScheme.onSecondaryContainer)
+                        ) {
+                            Icon(Icons.Default.Folder, contentDescription = null)
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Vault")
+                        }
                     }
                     
                     Row(

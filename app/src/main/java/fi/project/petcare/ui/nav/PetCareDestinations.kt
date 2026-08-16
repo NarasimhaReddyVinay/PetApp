@@ -27,6 +27,10 @@ sealed class Screen(val route: String, val unselectedIcon: ImageVector? = null, 
     object AiAssistant : Screen(route = "AiAssistant")
     object PetSkills : Screen(route = "PetSkills")
     object PetExpenses : Screen(route = "PetExpenses")
+    object PetJournal : Screen(route = "PetJournal")
+    object PetNutrition : Screen(route = "PetNutrition")
+    object PetMap : Screen(route = "PetMap")
+    object PetVault : Screen(route = "PetVault")
     object Settings : Screen(route = "Settings", unselectedIcon = Icons.Outlined.Settings, selectedIcon = Icons.Filled.Settings)
 }
 

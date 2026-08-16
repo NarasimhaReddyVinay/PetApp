@@ -25,6 +25,10 @@ import fi.project.petcare.ui.screens.PetAiAssistantScreen
 import fi.project.petcare.ui.screens.HomeScreen
 import fi.project.petcare.ui.screens.skills.SkillScreen
 import fi.project.petcare.ui.screens.expenses.ExpenseScreen
+import fi.project.petcare.ui.screens.journal.JournalScreen
+import fi.project.petcare.ui.screens.nutrition.NutritionScreen
+import fi.project.petcare.ui.screens.map.MapScreen
+import fi.project.petcare.ui.screens.vault.DocumentVaultScreen
 import fi.project.petcare.ui.screens.PetListScreen
 import fi.project.petcare.ui.screens.ProfileScreen
 import fi.project.petcare.ui.screens.SettingsScreen
@@ -91,6 +95,18 @@ fun NavGraph(
         }
         composable(Screen.PetExpenses.route) {
             ExpenseScreen(petId = "demo-pet")
+        }
+        composable(Screen.PetJournal.route) {
+            JournalScreen(petId = "demo-pet")
+        }
+        composable(Screen.PetNutrition.route) {
+            NutritionScreen(petId = "demo-pet")
+        }
+        composable(Screen.PetMap.route) {
+            MapScreen()
+        }
+        composable(Screen.PetVault.route) {
+            DocumentVaultScreen(petId = "demo-pet")
         }
         composable(Screen.Dashboard.Community.route) {
             Dashboard(
